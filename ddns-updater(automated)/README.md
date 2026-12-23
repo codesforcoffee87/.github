@@ -19,7 +19,7 @@ Setup Instructions:
 
 1. Clone the Repo
 
-git clone https://github.com/your-username/ddns-updater.git
+git clone https://github.com/init-redraft/ddns-updater.git
 cd ddns-updater
 
 2. Configure Environment Variables
